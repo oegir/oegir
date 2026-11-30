@@ -47,6 +47,11 @@
 - Name plan files `__tmp/prompts/plan-<topic>.prompt.md`. The `plan-` prefix and `.prompt.md` suffix are what matter; `<topic>` is a short descriptive name.
 - Plans are disposable: the owner reviews, edits, postpones, reorders, or deletes them manually. Do not rename, clean up, or delete existing plans, and do not treat them as a source of truth or as a queue of pending work unless asked to execute a specific plan.
 
+## Pull Requests
+
+- Never merge a pull request without the owner's explicit approval for that pull request. Open it, report the link, and stop.
+- An approval to merge one pull request does not cover the next one. A request to change the site is not an approval to merge.
+
 ## GitHub Issues
 
 - Keep issues focused on recording the problem in the shortest clear form, ideally one or two sentences.
