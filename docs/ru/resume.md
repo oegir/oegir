@@ -10,7 +10,7 @@
 
 ## Профиль
 
-PHP Backend-разработчик с более чем 10-летним совокупным опытом разработки программного обеспечения и веб-приложений. Уверенно работаю с унаследованными системами, создаю и улучшаю надежные сервисы и эффективно взаимодействую с frontend-командами.
+PHP Backend-разработчик с более чем 10-летним совокупным опытом разработки программного обеспечения и веб-приложений. Уверенно работаю с унаследованными системами, создаю и улучшаю надежные сервисы и эффективно взаимодействую с frontend-командами. Следую принципам DDD там, где это позволяет кодовая база; до сих пор работал в основном в существующих архитектурах и унаследованном коде, где DDD, как правило, не применяется.
 
 Мой основной стек: **PHP, MySQL, SQL и REST API**. Также имею опыт работы с хостинговой инфраструктурой, биллинговыми системами, CRM-решениями и микросервисной архитектурой.
 
@@ -29,7 +29,7 @@ PHP Backend-разработчик с более чем 10-летним сово
 **Разработчик программного обеспечения** | Октябрь 2021 - настоящее время | Удаленная работа<br>
 София, Болгария
 
-Backend-разработка для WHMCS, платформы биллинга и автоматизации, которой пользуются тысячи хостинг-провайдеров, и для расширений панели управления Plesk.
+Backend-разработка для WHMCS, платформы биллинга и автоматизации, которой пользуются тысячи хостинг-провайдеров, и для расширений панели управления Plesk. Команда работала по Agile/Scrum: ежедневные 15-минутные стендапы, планирование спринтов и ретроспективы.
 
 **WHMCS - биллинг и платежные модули**
 
@@ -45,10 +45,16 @@ Backend-разработка для WHMCS, платформы биллинга �
 - Добавил поддержку PHP 8.4 в 5 расширений; восстановил и расширил экспорт списков Plesk в CSV, увеличив число доступных для экспорта списков с 6 до 30.
 - Устранил уязвимости контроля доступа и утечки чувствительных данных в трех расширениях.
 - Поддерживал автотесты и CI-пайплайны на Jenkins для ~13 расширений: устранял нестабильные тесты и адаптировал пайплайны при переезде CI к другому облачному провайдеру.
+- Вносил небольшие исправления во фронтенды на React некоторых расширений Plesk.
+
+**Разработка с помощью ИИ**
+
+- Использовал Claude Code и Claude Desktop для анализа кода: выяснял, что делает конкретная переменная, условие или функция и зачем она нужна, вместо того чтобы проходить код построчно в отладчике.
+- Генерировал с помощью ИИ первые прототипы функциональности, затем вручную проверял каждый прототип, ставил под сомнение реализацию, запрашивал исправления и дорабатывал код руками, пока он не соответствовал задуманному дизайну.
 
 **Навыки**
 
-`PHP` `Node.js` `WHMCS` `Plesk` `Биллинговые системы` `Платежные шлюзы` `Stripe` `PayPal` `Хостинговая инфраструктура` `Grafana` `Мониторинг` `Автоматизация` `Автотесты` `Регрессионное тестирование` `Jenkins` `CI-пайплайны`
+`PHP` `Node.js` `React` `WHMCS` `Plesk` `Биллинговые системы` `Платежные шлюзы` `Stripe` `PayPal` `Хостинговая инфраструктура` `Grafana` `Мониторинг` `Автоматизация` `Автотесты` `Регрессионное тестирование` `Jenkins` `CI-пайплайны` `Agile/Scrum` `Claude Code` `Claude Desktop`
 
 ### [HTML Academy](https://htmlacademy.ru/)
 
@@ -118,10 +124,12 @@ Backend- и frontend-разработка для нескольких проду
 - С нуля разработал на Vue.js фронтенд внутренней админки с аналитическими отчетами по продукту компании.
 - Перевел на Vue.js существующие отчеты и сделал новые: базовый отчет с группировками, UTM-фильтрами, выбором колонок и LTV, когортный анализ, итоги и графики, экспорт в Excel/CSV. Колонки отчетов подгружаются с сервера в общий компонент, настройки сохраняются для каждого пользователя.
 - На бэкенде (PHP, ClickHouse) добавил журнал действий администраторов, разграничение прав доступа и фильтрацию бот-трафика в статистике.
+- Устранил сбои в воркерах очередей Redis, переносивших данные о показах рекламы в ClickHouse: воркеры не перезапускались после деплоя на продакшен и падали на неожиданных данных; сделал их устойчивее.
 
 **API сервиса обмена сообщениями**
 
 - По ТЗ разработал с нуля REST API на Symfony для сервиса обмена сообщениями между пользователями и администраторами. API обслуживало админку на Vue.js и встраиваемый виджет.
+- Описал модель данных сущностями и связями Doctrine ORM, изменения схемы вел через миграции Doctrine.
 - Реализовал авторизацию по токенам с ограниченным временем жизни и CSRF-защитой, диалоги и сообщения с вложениями, редактированием и статусами, проекты пользователей, роли и CORS для виджета на сторонних сайтах.
 - Обновил проект с Symfony 4 до Symfony 5, подготовил фикстуры и деплой на тестовый и боевой серверы.
 
@@ -141,7 +149,7 @@ Backend- и frontend-разработка для нескольких проду
 
 **Навыки**
 
-`PHP` `Symfony` `Doctrine` `Sonata Admin` `REST API` `OpenAPI` `MySQL` `MariaDB` `ClickHouse` `SQL` `JavaScript` `Vue.js` `Vuex` `Vuetify` `Yandex Tomita-parser` `TextCat` `NLP` `Docker` `Capistrano` `GitFlow` `Платежные шлюзы` `CPA-сети`
+`PHP` `Symfony` `Doctrine` `Sonata Admin` `REST API` `OpenAPI` `MySQL` `MariaDB` `ClickHouse` `Redis` `SQL` `JavaScript` `Vue.js` `Vuex` `Vuetify` `Yandex Tomita-parser` `TextCat` `NLP` `Docker` `Capistrano` `GitFlow` `Платежные шлюзы` `CPA-сети`
 
 ### [REG.RU](https://www.reg.ru/) - Domain Registration, Web Hosting, and VPS Services
 
@@ -159,6 +167,8 @@ Backend-разработка в небольшой команде для Effect.
 
 - Участвовал в выделении API виджета в отдельный микросервис на Yii2 с GraphQL под новую версию виджета на Angular.
 - Участвовал в разработке бэкенда чата в виджете и интеграций со Slack и Viber: посетитель сайта мог оставить телефон или аккаунт в мессенджере либо написать в чат, а владелец сайта связывался с ним по телефону или через мессенджер и отвечал на сообщения из админки или прямо из Slack или Viber.
+- Вносил изменения в виджет после его переписывания на Angular и TypeScript.
+- Работал над более поздней версией виджета на WebSockets.
 
 **Интеграция с Asterisk и админка**
 
@@ -173,7 +183,7 @@ Backend-разработка в небольшой команде для Effect.
 
 **Навыки**
 
-`PHP` `Yii2` `Slim` `REST API` `GraphQL` `MySQL` `SQL` `Микросервисная архитектура` `Asterisk` `Angular` `Биллинговые системы` `Slack` `Viber` `Codeception` `Selenium` `Автотесты` `WordPress` `XML-RPC`
+`PHP` `Yii2` `Slim` `REST API` `GraphQL` `WebSockets` `MySQL` `SQL` `Микросервисная архитектура` `Asterisk` `Angular` `TypeScript` `Биллинговые системы` `Slack` `Viber` `Codeception` `Selenium` `Автотесты` `WordPress` `XML-RPC`
 
 ### <a id="sole-proprietor-konstantin-borisovich-gromov"></a>ИП Громов Константин Борисович
 
@@ -191,6 +201,7 @@ Backend-разработка в небольшой команде для Effect.
 - Разрабатывал и сопровождал backend-функциональность сайтов клиентов на PHP, MySQL и JavaScript.
 - Интегрировал 1С с сайтами клиентов для поддержки бизнес-процессов.
 - Сопровождал кастомные веб-приложения и системы управления контентом на Joomla + VirtueMart, Drupal и NetCat.
+- Делал сайты клиентов на основе шаблонов на Joomla, Drupal и WordPress.
 
 ### <a id="rossite-llc"></a>ООО «Россайт»
 
@@ -225,11 +236,34 @@ Backend-разработка в небольшой команде для Effect.
 - Модифицировал типовые конфигурации 1С под требования заказчиков и поддерживал бизнес-процессы.
 - Устанавливал и обновлял программное обеспечение 1С в клиентских средах.
 
+## Проекты
+
+### [SmsFilter](https://github.com/oegir/SmsFilter)
+
+**Курсовой проект под Android** | Декабрь 2017 - Январь 2018<br>
+Московский технологический институт
+
+- Перехватывает входящие SMS через BroadcastReceiver и блокирует сообщения от отправителей из черного списка, который ведет пользователь; заблокированные сообщения можно сохранять в базе SQLite.
+- Экраны списка сохраненных SMS, просмотра и удаления сообщений, добавления, редактирования и удаления заблокированных отправителей, настроек.
+
+**Навыки**
+
+`Java` `Android SDK` `Gradle` `SQLite`
+
+### <a id="resume-website"></a>[Сайт-резюме](https://github.com/oegir/oegir)
+
+- Этот сайт на Docsify на английском, русском и болгарском языках, полностью написанный с помощью ИИ-агентов: сначала GitHub Copilot, затем Claude в VS Code.
+- Правила для агента в CLAUDE.md, изменения через issues и pull requests, приемочные тесты на Playwright.
+
+**Навыки**
+
+`Docsify` `Markdown` `GitHub Copilot` `Claude` `Playwright`
+
 ## Навыки
 
 ### Backend и данные
 
-`PHP` `Yii2` `Symfony` `Slim` `Doctrine` `Node.js` `Python` `LangGraph` `MySQL` `MariaDB` `ClickHouse` `SQL` `REST API` `OpenAPI` `GraphQL` `Composer` `Микросервисная архитектура`
+`PHP` `Yii2` `Symfony` `Slim` `Doctrine` `Node.js` `Python` `LangGraph` `MySQL` `MariaDB` `ClickHouse` `SQL` `REST API` `OpenAPI` `GraphQL` `WebSockets` `Composer` `Микросервисная архитектура`
 
 ### Обработка текста и NLP
 
@@ -237,15 +271,19 @@ Backend-разработка в небольшой команде для Effect.
 
 ### Frontend и CMS
 
-`JavaScript` `Angular` `Vue.js` `Vuex` `Vuetify` `React` `jQuery` `Bootstrap` `WordPress` `Joomla` `Drupal` `NetCat` `Bitrix`
+`JavaScript` `TypeScript` `Angular` `Vue.js` `Vuex` `Vuetify` `React` `jQuery` `Bootstrap` `WordPress` `Joomla` `Drupal` `NetCat` `Bitrix`
 
 ### Инфраструктура и бизнес-системы
 
-`WHMCS` `Plesk` `Биллинговые системы` `Платежные шлюзы` `Stripe` `PayPal` `Хостинговая инфраструктура` `Grafana` `Мониторинг` `Автоматизация` `Docker` `Docker Compose` `nginx` `Capistrano` `Xdebug` `XHProf` `CPA-сети` `Asterisk` `CRM` `1С`
+`WHMCS` `Plesk` `Биллинговые системы` `Платежные шлюзы` `Stripe` `PayPal` `Хостинговая инфраструктура` `Grafana` `Мониторинг` `Автоматизация` `Linux (Ubuntu)` `Docker` `Docker Compose` `nginx` `Capistrano` `Xdebug` `XHProf` `CPA-сети` `Asterisk` `CRM` `1С`
 
 ### Тестирование и CI
 
 `Автотесты` `Регрессионное тестирование` `PHPUnit` `Codeception` `Selenium` `Jenkins` `CI-пайплайны` `Код-ревью`
+
+### Разработка с помощью ИИ
+
+`GitHub Copilot` `Claude Code` `Claude Desktop`
 
 ## Образование
 
@@ -257,14 +295,14 @@ Backend-разработка в небольшой команде для Effect.
 ## Языки
 
 - **Русский:** родной
-- **Английский:** B1 / ограниченное рабочее владение
-- **Болгарский:** начальный уровень
+- **Английский:** B2 / выше среднего (Upper Intermediate)
+- **Болгарский:** начальный уровень; прохожу курс уровня B1, сертификат ожидается в июне 2027
 
 ## Сертификаты
 
 ### Проверка уровня английского
 
-- [Duolingo English Test](https://certs.duolingo.com/hzfidxvyz3g0fjwp)
+- [Duolingo English Test](https://certs.duolingo.com/n8ubl2fl4jnsot0r): CEFR B2 (2026)
 
 ### Платформы обучения
 
@@ -272,11 +310,24 @@ Backend-разработка в небольшой команде для Effect.
 - [Docker Foundations Professional](https://www.linkedin.com/learning/certificates/45095e93af8d4d4e19c92b481a3e0e509b935289b7ad3ac0eec3cfe0e897a4a2)
 - [Introduction to LangGraph - Python (LangChain Academy)](https://academy.langchain.com/certificates/pvnjvjy3rf)
 
+### Национальный открытый университет «ИНТУИТ»
+
+- [Программирование на Java](https://intuit.ru/document/?program=21337&diplom=441&type=I&user_id=758972&public=y) (2014)
+- [Разработка приложений для Android](https://intuit.ru/document/?program=21444&diplom=441&type=I&user_id=758972&public=y) (2014)
+- [Разработка приложений для Android 4.0](https://intuit.ru/document/?program=21445&diplom=441&type=I&user_id=758972&public=y) (2014)
+- [Введение в UML](https://intuit.ru/document/?program=20820&diplom=441&type=I&user_id=758972&public=y) (2013)
+- [Практикум по программированию на JavaScript](https://intuit.ru/document/?program=21304&diplom=441&type=I&user_id=758972&public=y) (2008)
+- [Введение в реляционные базы данных](https://intuit.ru/document/?program=20884&diplom=441&type=I&user_id=758972&public=y) (2008)
+- [Введение в программирование на C# 2.0](https://intuit.ru/document/?program=20866&diplom=441&type=I&user_id=758972&public=y) (2008)
+- [Введение в JavaScript](https://intuit.ru/document/?program=20811&diplom=441&type=I&user_id=758972&public=y) (2007)
+- [Основы ASP.NET 2.0](https://intuit.ru/document/?program=21148&diplom=441&type=I&user_id=758972&public=y) (2007)
+- [Основы программирования на C#](https://intuit.ru/document/?program=21208&diplom=441&type=I&user_id=758972&public=y) (2007)
+- [Создание Windows-приложений на Visual C#](https://intuit.ru/document/?program=21499&diplom=441&type=I&user_id=758972&public=y) (2007)
+- [Основы программирования на JavaScript](https://intuit.ru/document/?program=21209&diplom=441&type=I&user_id=758972&public=y) (2006)
+
 ### Прочее
 
-- Введение в реляционные базы данных
 - Веб-программирование на PHP 5.2
-- Основы программирования на JavaScript
 
 ## Контакты
 

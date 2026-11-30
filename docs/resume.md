@@ -10,7 +10,7 @@ Varna, Bulgaria | Open to relocation within the EU
 
 ## Profile
 
-PHP Backend Developer with 10+ years of combined experience in software and web development. I build and improve reliable services, work comfortably with legacy systems, and collaborate effectively with frontend teams.
+PHP Backend Developer with 10+ years of combined experience in software and web development. I build and improve reliable services, work comfortably with legacy systems, and collaborate effectively with frontend teams. I follow DDD principles where the codebase allows; most of my work so far has been in existing architectures and legacy code where DDD is usually not present.
 
 My core stack is **PHP, MySQL, SQL, and REST API**, with experience across hosting infrastructure, billing systems, CRM solutions, and microservice architecture.
 
@@ -29,7 +29,7 @@ I also have experience in natural language text processing: language identificat
 **Software Developer** | October 2021 - Present | Remote<br>
 Sofia, Bulgaria
 
-Backend development for WHMCS, a billing and automation platform used by thousands of hosting providers, and for Plesk control panel extensions.
+Backend development for WHMCS, a billing and automation platform used by thousands of hosting providers, and for Plesk control panel extensions. The team worked in Agile/Scrum: daily 15-minute stand-ups, sprint planning, and retrospectives.
 
 **WHMCS - billing and payment gateways**
 
@@ -45,10 +45,16 @@ Backend development for WHMCS, a billing and automation platform used by thousan
 - Added PHP 8.4 support to 5 extensions, and restored and expanded CSV export of Plesk lists, increasing the number of exportable lists from 6 to 30.
 - Fixed access control vulnerabilities and sensitive data exposure in three extensions.
 - Maintained automated tests and Jenkins CI pipelines for about 13 extensions, fixing flaky tests and adapting pipelines during a CI move to another cloud provider.
+- Made small fixes in the React frontends of some Plesk extensions.
+
+**AI-assisted development**
+
+- Used Claude Code and Claude Desktop for code analysis: asking what a specific variable, condition, or function does and why it is needed, instead of tracing it line by line in a debugger.
+- Used AI to generate first prototypes of features, then reviewed each prototype manually, questioned the implementation, requested fixes, and edited the code by hand until it matched the intended design.
 
 **Skills**
 
-`PHP` `Node.js` `WHMCS` `Plesk` `Billing systems` `Payment gateways` `Stripe` `PayPal` `Hosting infrastructure` `Grafana` `Monitoring` `Automation` `Automated testing` `Regression testing` `Jenkins` `CI pipelines`
+`PHP` `Node.js` `React` `WHMCS` `Plesk` `Billing systems` `Payment gateways` `Stripe` `PayPal` `Hosting infrastructure` `Grafana` `Monitoring` `Automation` `Automated testing` `Regression testing` `Jenkins` `CI pipelines` `Agile/Scrum` `Claude Code` `Claude Desktop`
 
 ### [HTML Academy](https://htmlacademy.ru/)
 
@@ -118,10 +124,12 @@ Backend and frontend development for several company products: adfind.io, an ad 
 - Developed from scratch the Vue.js frontend of an internal admin panel with product analytics reports.
 - Migrated existing reports to Vue.js and built new ones: a base report with groupings, UTM filters, column selection, and LTV; cohort analysis; totals and charts; Excel/CSV export. Report columns are loaded from the server into a shared component, and report settings are saved per user.
 - On the backend (PHP, ClickHouse), added an administrator action log, access permissions, and bot traffic filtering in statistics.
+- Fixed failures in the Redis queue workers that moved ad view data into ClickHouse: workers that did not restart after production deploys and workers that crashed on unexpected data, and made them more resilient.
 
 **Messaging service API**
 
 - Developed from scratch, to specification, a Symfony REST API for a messaging service between users and administrators, serving a Vue.js admin panel and an embeddable widget.
+- Modeled the data with Doctrine ORM entities and relations, and managed schema changes with Doctrine migrations.
 - Implemented token authentication with a limited lifetime and CSRF protection, conversations and messages with attachments, editing, and statuses, user projects, roles, and CORS for the widget on third-party sites.
 - Upgraded the project from Symfony 4 to Symfony 5, prepared fixtures, and set up deployment to test and production servers.
 
@@ -141,7 +149,7 @@ Backend and frontend development for several company products: adfind.io, an ad 
 
 **Skills**
 
-`PHP` `Symfony` `Doctrine` `Sonata Admin` `REST API` `OpenAPI` `MySQL` `MariaDB` `ClickHouse` `SQL` `JavaScript` `Vue.js` `Vuex` `Vuetify` `Yandex Tomita-parser` `TextCat` `NLP` `Docker` `Capistrano` `GitFlow` `Payment gateways` `CPA networks`
+`PHP` `Symfony` `Doctrine` `Sonata Admin` `REST API` `OpenAPI` `MySQL` `MariaDB` `ClickHouse` `Redis` `SQL` `JavaScript` `Vue.js` `Vuex` `Vuetify` `Yandex Tomita-parser` `TextCat` `NLP` `Docker` `Capistrano` `GitFlow` `Payment gateways` `CPA networks`
 
 ### [REG.RU](https://www.reg.ru/) - Domain Registration, Web Hosting, and VPS Services
 
@@ -159,6 +167,8 @@ Backend development in a small team for Effect.com, a website widget for online 
 
 - Took part in extracting the widget API into a separate Yii2 microservice with GraphQL for the new Angular version of the widget.
 - Took part in developing the widget chat backend and the Slack and Viber integrations: visitors could leave a phone number or a messenger account or write in the chat, and site owners contacted them by phone or messenger and replied from the admin panel or directly from Slack or Viber.
+- Made changes to the widget after it was rewritten in Angular and TypeScript.
+- Worked on a later version of the widget that used WebSockets.
 
 **Asterisk integration and admin panel**
 
@@ -173,7 +183,7 @@ Backend development in a small team for Effect.com, a website widget for online 
 
 **Skills**
 
-`PHP` `Yii2` `Slim` `REST API` `GraphQL` `MySQL` `SQL` `Microservice architecture` `Asterisk` `Angular` `Billing systems` `Slack` `Viber` `Codeception` `Selenium` `Automated testing` `WordPress` `XML-RPC`
+`PHP` `Yii2` `Slim` `REST API` `GraphQL` `WebSockets` `MySQL` `SQL` `Microservice architecture` `Asterisk` `Angular` `TypeScript` `Billing systems` `Slack` `Viber` `Codeception` `Selenium` `Automated testing` `WordPress` `XML-RPC`
 
 ### Sole Proprietor Konstantin Borisovich Gromov
 
@@ -191,6 +201,7 @@ Saint Petersburg, Russia
 - Developed and maintained backend functionality for client websites using PHP, MySQL, and JavaScript.
 - Integrated 1C with client websites to support business workflows.
 - Maintained custom web applications and content systems built with Joomla + VirtueMart, Drupal, and NetCat.
+- Built client websites from templates on Joomla, Drupal, and WordPress.
 
 ### Rossite LLC
 
@@ -225,11 +236,34 @@ Saint Petersburg, Russia
 - Modified standard 1C configurations to meet customer requirements and support business workflows.
 - Installed and updated 1C software in client environments.
 
+## Projects
+
+### [SmsFilter](https://github.com/oegir/SmsFilter)
+
+**Android course project** | December 2017 - January 2018<br>
+Moscow Technological Institute
+
+- Intercepts incoming SMS with a BroadcastReceiver and blocks messages from senders on a user-managed block list, optionally storing blocked messages in a SQLite database.
+- Screens for the stored SMS list, viewing and deleting messages, adding, editing, and removing blocked senders, and settings.
+
+**Skills**
+
+`Java` `Android SDK` `Gradle` `SQLite`
+
+### [Resume website](https://github.com/oegir/oegir)
+
+- This Docsify website in English, Russian, and Bulgarian, written entirely with AI coding agents: first GitHub Copilot, then Claude in VS Code.
+- Rules for the agent in CLAUDE.md, changes through issues and pull requests, and Playwright acceptance tests.
+
+**Skills**
+
+`Docsify` `Markdown` `GitHub Copilot` `Claude` `Playwright`
+
 ## Skills
 
 ### Backend & Data
 
-`PHP` `Yii2` `Symfony` `Slim` `Doctrine` `Node.js` `Python` `LangGraph` `MySQL` `MariaDB` `ClickHouse` `SQL` `REST API` `OpenAPI` `GraphQL` `Composer` `Microservice architecture`
+`PHP` `Yii2` `Symfony` `Slim` `Doctrine` `Node.js` `Python` `LangGraph` `MySQL` `MariaDB` `ClickHouse` `SQL` `REST API` `OpenAPI` `GraphQL` `WebSockets` `Composer` `Microservice architecture`
 
 ### Text Processing & NLP
 
@@ -237,15 +271,19 @@ Saint Petersburg, Russia
 
 ### Frontend & CMS
 
-`JavaScript` `Angular` `Vue.js` `Vuex` `Vuetify` `React` `jQuery` `Bootstrap` `WordPress` `Joomla` `Drupal` `NetCat` `Bitrix`
+`JavaScript` `TypeScript` `Angular` `Vue.js` `Vuex` `Vuetify` `React` `jQuery` `Bootstrap` `WordPress` `Joomla` `Drupal` `NetCat` `Bitrix`
 
 ### Infrastructure & Business Systems
 
-`WHMCS` `Plesk` `Billing systems` `Payment gateways` `Stripe` `PayPal` `Hosting infrastructure` `Grafana` `Monitoring` `Automation` `Docker` `Docker Compose` `nginx` `Capistrano` `Xdebug` `XHProf` `CPA networks` `Asterisk` `CRM` `1C`
+`WHMCS` `Plesk` `Billing systems` `Payment gateways` `Stripe` `PayPal` `Hosting infrastructure` `Grafana` `Monitoring` `Automation` `Linux (Ubuntu)` `Docker` `Docker Compose` `nginx` `Capistrano` `Xdebug` `XHProf` `CPA networks` `Asterisk` `CRM` `1C`
 
 ### Testing & CI
 
 `Automated testing` `Regression testing` `PHPUnit` `Codeception` `Selenium` `Jenkins` `CI pipelines` `Code review`
+
+### AI-assisted development
+
+`GitHub Copilot` `Claude Code` `Claude Desktop`
 
 ## Education
 
@@ -257,14 +295,14 @@ August 2017 - April 2022
 ## Languages
 
 - **Russian:** Native
-- **English:** B1 / Limited working proficiency
-- **Bulgarian:** Elementary proficiency
+- **English:** B2 / Upper Intermediate
+- **Bulgarian:** Elementary proficiency; B1 course in progress, certificate expected June 2027
 
 ## Certifications
 
 ### Language proficiency
 
-- [Duolingo English Test](https://certs.duolingo.com/hzfidxvyz3g0fjwp)
+- [Duolingo English Test](https://certs.duolingo.com/n8ubl2fl4jnsot0r): CEFR B2 (2026)
 
 ### Learning platforms
 
@@ -272,11 +310,24 @@ August 2017 - April 2022
 - [Docker Foundations Professional](https://www.linkedin.com/learning/certificates/45095e93af8d4d4e19c92b481a3e0e509b935289b7ad3ac0eec3cfe0e897a4a2)
 - [Introduction to LangGraph - Python (LangChain Academy)](https://academy.langchain.com/certificates/pvnjvjy3rf)
 
+### INTUIT National Open University
+
+- [Programming in Java](https://intuit.ru/document/?program=21337&diplom=441&type=I&user_id=758972&public=y) (2014)
+- [Android Application Development](https://intuit.ru/document/?program=21444&diplom=441&type=I&user_id=758972&public=y) (2014)
+- [Android 4.0 Application Development](https://intuit.ru/document/?program=21445&diplom=441&type=I&user_id=758972&public=y) (2014)
+- [Introduction to UML](https://intuit.ru/document/?program=20820&diplom=441&type=I&user_id=758972&public=y) (2013)
+- [JavaScript Programming Workshop](https://intuit.ru/document/?program=21304&diplom=441&type=I&user_id=758972&public=y) (2008)
+- [Introduction to Relational Databases](https://intuit.ru/document/?program=20884&diplom=441&type=I&user_id=758972&public=y) (2008)
+- [Introduction to C# 2.0 Programming](https://intuit.ru/document/?program=20866&diplom=441&type=I&user_id=758972&public=y) (2008)
+- [Introduction to JavaScript](https://intuit.ru/document/?program=20811&diplom=441&type=I&user_id=758972&public=y) (2007)
+- [ASP.NET 2.0 Basics](https://intuit.ru/document/?program=21148&diplom=441&type=I&user_id=758972&public=y) (2007)
+- [C# Programming Basics](https://intuit.ru/document/?program=21208&diplom=441&type=I&user_id=758972&public=y) (2007)
+- [Creating Windows Applications with Visual C#](https://intuit.ru/document/?program=21499&diplom=441&type=I&user_id=758972&public=y) (2007)
+- [The Basics of Programming with JavaScript](https://intuit.ru/document/?program=21209&diplom=441&type=I&user_id=758972&public=y) (2006)
+
 ### Other
 
-- Introduction to Relational Databases
 - PHP 5.2 Web Programming
-- The Basics of Programming with JavaScript
 
 ## Contact
 
