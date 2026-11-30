@@ -11,6 +11,7 @@
 - `index.html` - page shell, Docsify configuration, language auto-redirect, per-language sidebar selection, JSON-LD structured data, canonical and `hreflang` links.
 - `docs/resume.md` - English resume; primary source of truth for resume content.
 - `docs/ru/resume.md`, `docs/bg/resume.md` - Russian and Bulgarian versions derived from the English resume.
+- `docs/bg/bluecard.md` - Bulgarian-only EU Blue Card note for Bulgarian employers, linked from the Bulgarian resume and sidebar. It has no English or Russian counterpart; keep it and its links when updating the Bulgarian version from English.
 - `docs/_sidebar.md`, `docs/ru/_sidebar.md`, `docs/bg/_sidebar.md` - per-language navigation; links point to headings in the matching resume file.
 - `styles.css` - all project-specific visual styling.
 - `llms.txt`, `robots.txt`, `sitemap.xml` - discovery files for crawlers and AI assistants; they link to the raw Markdown resumes.
