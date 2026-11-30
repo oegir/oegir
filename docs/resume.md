@@ -20,7 +20,7 @@ I also have experience in natural language text processing: language identificat
 
 **Job preferences:** Prefer a Bulgarian employer; also open to relocation within the EU.
 
-**Salary expectations:** EUR 3,600-4,000 gross per month, negotiable.
+**Salary expectations:** EUR 3,000-4,000 gross per month, depending on the terms.
 
 ## Experience
 
