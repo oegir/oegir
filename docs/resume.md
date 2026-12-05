@@ -279,7 +279,7 @@ Moscow Technological Institute
 
 ### Testing & CI
 
-`Automated testing` `Regression testing` `PHPUnit` `Codeception` `Selenium` `Jenkins` `CI pipelines` `Code review`
+`Automated testing` `Regression testing` `PHPUnit` `Codeception` `Selenium` `Postman` `PhpStorm HTTP Client` `Jenkins` `CI pipelines` `Code review`
 
 ### AI-assisted development
 

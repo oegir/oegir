@@ -279,7 +279,7 @@ Backend-разработка в небольшой команде для Effect.
 
 ### Тестирование и CI
 
-`Автотесты` `Регрессионное тестирование` `PHPUnit` `Codeception` `Selenium` `Jenkins` `CI-пайплайны` `Код-ревью`
+`Автотесты` `Регрессионное тестирование` `PHPUnit` `Codeception` `Selenium` `Postman` `PhpStorm HTTP Client` `Jenkins` `CI-пайплайны` `Код-ревью`
 
 ### Разработка с помощью ИИ
 

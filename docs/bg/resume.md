@@ -279,7 +279,7 @@ Backend разработка в малък екип за Effect.com, уидже�
 
 ### Тестване и CI
 
-`Автоматизирани тестове` `Регресионно тестване` `PHPUnit` `Codeception` `Selenium` `Jenkins` `CI пайплайни` `Код ревю`
+`Автоматизирани тестове` `Регресионно тестване` `PHPUnit` `Codeception` `Selenium` `Postman` `PhpStorm HTTP Client` `Jenkins` `CI пайплайни` `Код ревю`
 
 ### Разработка с помощта на AI
 
