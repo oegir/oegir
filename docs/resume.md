@@ -44,7 +44,7 @@ Backend development for WHMCS, a billing and automation platform used by thousan
 - Prepared the Node.js backend of an SSL extension for short-lived certificates ahead of the CA/Browser Forum lifetime reductions, adding multiple certificates per order and certificate revocation and reissue endpoints.
 - Added PHP 8.4 support to 5 extensions, and restored and expanded CSV export of Plesk lists, increasing the number of exportable lists from 6 to 30.
 - Fixed access control vulnerabilities and sensitive data exposure in three extensions.
-- Maintained automated tests and Jenkins CI pipelines for about 13 extensions, fixing flaky tests and adapting pipelines during a CI move to another cloud provider.
+- Maintained automated tests and Jenkins CI pipelines for about 13 Plesk Extensions, fixing flaky tests and adapting pipelines during a CI move to another cloud provider.
 - Made small fixes in the React frontends of some Plesk extensions.
 
 **AI-assisted development**
