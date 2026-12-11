@@ -225,6 +225,7 @@ Saint Petersburg, Russia
 Saint Petersburg, Russia
 
 - Prepared supplier price lists in Microsoft Excel for import into the 1C database.
+- Wrote complex VBA macros in Microsoft Excel to parse partners' price lists.
 - Added product images and technical specifications to Bitrix CMS pages.
 
 ### ECOS Implementation Center LLC
@@ -276,6 +277,10 @@ Moscow Technological Institute
 ### Infrastructure & Business Systems
 
 `WHMCS` `Plesk` `Billing systems` `Payment gateways` `Stripe` `PayPal` `Hosting infrastructure` `Grafana` `Monitoring` `Automation` `Linux (Ubuntu)` `Docker` `Docker Compose` `nginx` `Capistrano` `Xdebug` `XHProf` `CPA networks` `Asterisk` `CRM` `1C`
+
+### Office
+
+`Microsoft Word` `Microsoft Excel` `VBA macros` `Spreadsheets` `Printable forms`
 
 ### Testing & CI
 
