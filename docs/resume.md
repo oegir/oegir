@@ -33,10 +33,9 @@ Backend development for WHMCS, a billing and automation platform used by thousan
 
 **WHMCS - billing and payment gateways**
 
-- Resolved a critical payment-sync failure in the Stripe module caused by a breaking Stripe API change, restoring automatic payment recording instead of manual reconciliation by providers.
 - Proposed and built a unified currency service in the WHMCS core to replace duplicated logic in the Stripe and PayPal modules, and used it for on-the-fly currency conversion that kept Stripe integrations working after Stripe allowed account currency changes.
 - Fixed production defects in the WHMCS core, from a customer-reported VAT miscalculation on prorated payments (fixed with regression tests within one sprint) to invoice, order, and OAuth mail authentication issues, adding automated tests for every change.
-- Maintained the PayPal integration through PayPal API and checkout changes, and extended the WHMCS-Plesk integration to sync domain nameservers through the Plesk XML API.
+- Maintained the Stripe and PayPal integrations through payment provider API and checkout changes, including restoring payment sync after a breaking Stripe API change, and extended the WHMCS-Plesk integration to sync domain nameservers through the Plesk XML API.
 
 **Plesk extensions**
 
