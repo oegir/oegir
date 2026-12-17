@@ -313,8 +313,11 @@ Backend разработка в малък екип за Effect.com, уидже�
 
 - [GitHub Foundations](https://learn.microsoft.com/en-us/users/57088098/credentials/9889d5bdc5074ddf)
 - [Docker Foundations Professional](https://www.linkedin.com/learning/certificates/45095e93af8d4d4e19c92b481a3e0e509b935289b7ad3ac0eec3cfe0e897a4a2)
+- [Microsoft Azure Essentials Professional Certificate](https://www.linkedin.com/learning/certificates/943378683c507da5b89254c79e78bcf3e07f26b2e457ccc0fb16ee5a56867f6a)
 - [Introduction to LangGraph - Python (LangChain Academy)](https://academy.langchain.com/certificates/pvnjvjy3rf)
 - [Playwright JS/TS Automation Testing from Scratch & Framework (Udemy)](https://www.udemy.com/certificate/UC-25f49f95-18dd-4afc-8249-c7da016f2766/)
+- [SOLID Principles in PHP (Udemy)](https://www.udemy.com/certificate/UC-d2b05571-b249-405e-8196-f77af910794f/)
+- [PHP Unit Testing with PHPUnit (Udemy)](https://www.udemy.com/certificate/UC-4c6daa25-ffbe-49c7-9966-6ebb5528a7ad/)
 
 ### Национален отворен университет „ИНТУИТ“
 
