@@ -334,10 +334,6 @@ Backend разработка в малък екип за Effect.com, уидже�
 - [Създаване на Windows приложения с Visual C#](https://intuit.ru/document/?program=21499&diplom=441&type=I&user_id=758972&public=y) (2007)
 - [Основи на програмирането с JavaScript](https://intuit.ru/document/?program=21209&diplom=441&type=I&user_id=758972&public=y) (2006)
 
-### Други
-
-- Уеб програмиране с PHP 5.2
-
 ## Контакти
 
 - [LinkedIn](https://www.linkedin.com/in/webprogrammist)

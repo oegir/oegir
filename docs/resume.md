@@ -334,10 +334,6 @@ August 2017 - April 2022
 - [Creating Windows Applications with Visual C#](https://intuit.ru/document/?program=21499&diplom=441&type=I&user_id=758972&public=y) (2007)
 - [The Basics of Programming with JavaScript](https://intuit.ru/document/?program=21209&diplom=441&type=I&user_id=758972&public=y) (2006)
 
-### Other
-
-- PHP 5.2 Web Programming
-
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/webprogrammist)
