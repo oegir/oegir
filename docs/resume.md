@@ -177,7 +177,7 @@ Backend development in a small team for Effect.com, a website widget for online 
 **Testing, query optimization, and blog**
 
 - For each task, maintained Codeception and Selenium automated tests: ran them on the branch before development, fixed existing tests and added new ones after the changes, deployed the branch to staging through CI (Atlassian tools), and closed the task only after a successful run.
-- Analyzed slow MySQL queries with EXPLAIN.
+- Analyzed slow MySQL queries with EXPLAIN and fixed them.
 - Developed a WordPress blog and a plugin that serves recent posts over XML-RPC to a section of the Effect.com website.
 
 **Skills**
