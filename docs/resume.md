@@ -31,7 +31,7 @@ Sofia, Bulgaria
 
 Backend development for WHMCS, a billing and automation platform used by thousands of hosting providers, and for Plesk control panel extensions. The team worked in Agile/Scrum: daily 15-minute stand-ups, sprint planning, and retrospectives.
 
-- Wrote PHP with strict typing (`strict_types`) and checked the code with static analysis.
+- Checked PHP code with static analysis.
 
 **WHMCS - billing and payment gateways**
 
@@ -110,6 +110,8 @@ Backend development for Timebook, a workforce management (WFM) system for time t
 Saint Petersburg, Russia
 
 Backend and frontend development for several company products: adfind.io, an ad campaign search and analytics service; an internal analytics admin panel; a messaging service; a game aggregator and installer; and a CPA network.
+
+- Wrote PHP with strict typing (`strict_types`).
 
 **adfind.io - ad campaign search and analytics service**
 
