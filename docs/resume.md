@@ -109,6 +109,8 @@ Saint Petersburg, Russia
 
 Backend and frontend development for several company products: adfind.io, an ad campaign search and analytics service; an internal analytics admin panel; a messaging service; a game aggregator and installer; and a CPA network.
 
+- Wrote PHP with strict typing (`strict_types`) and checked the code with static analysis.
+
 **adfind.io - ad campaign search and analytics service**
 
 - Developed automatic classification of ad creative texts by topic and language: topics are recognized by configurable weighted dictionary detectors, with an admin panel for managing topics and running tagging manually.
