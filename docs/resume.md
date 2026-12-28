@@ -31,8 +31,6 @@ Sofia, Bulgaria
 
 Backend development for WHMCS, a billing and automation platform used by thousands of hosting providers, and for Plesk control panel extensions. The team worked in Agile/Scrum: daily 15-minute stand-ups, sprint planning, and retrospectives.
 
-- Checked PHP code with static analysis.
-
 **WHMCS - billing and payment gateways**
 
 - Proposed and built a unified currency service in the WHMCS core to replace duplicated logic in the Stripe and PayPal modules, and used it for on-the-fly currency conversion that kept Stripe integrations working after Stripe allowed account currency changes.
@@ -111,7 +109,7 @@ Saint Petersburg, Russia
 
 Backend and frontend development for several company products: adfind.io, an ad campaign search and analytics service; an internal analytics admin panel; a messaging service; a game aggregator and installer; and a CPA network.
 
-- Wrote PHP with strict typing (`strict_types`).
+- Wrote PHP with strict typing (`strict_types`) and checked the code with static analysis.
 
 **adfind.io - ad campaign search and analytics service**
 
